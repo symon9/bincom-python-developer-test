@@ -135,7 +135,7 @@ def save_to_database(counts):
     except Exception as e:
         print(f"   Error saving to SQLite: {e}")
 
-# 7. Recursive Search (Bonus)
+# 7. Recursive Search
 def recursive_search(arr, target, low, high):
     if low > high:
         return -1

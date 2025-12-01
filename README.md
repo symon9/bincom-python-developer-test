@@ -7,12 +7,13 @@ This repository contains the solution for the Bincom Python Basic Developer Test
 - `bincom_test.py`: The main Python script that performs the analysis and implements the algorithms.
 - `python_class_question.html`: The source data file containing the table of colors.
 - `requirements.txt`: List of Python dependencies.
-- `walkthrough.md`: A detailed walkthrough of the solution and results.
+- `Dockerfile`: Configuration for running the application in Docker.
 
 ## Requirements
 
 - Python 3.x
-- PostgreSQL (optional, for the database task)
+- PostgreSQL
+- Docker (optional)
 
 ## Setup and Execution
 
@@ -32,13 +33,26 @@ This repository contains the solution for the Bincom Python Basic Developer Test
       *(On Windows PowerShell: `Copy-Item .env.example .env`)*
       
     - Open `.env` and update the `DB_PASS` with your actual PostgreSQL password.
-    
-    > **Note:** The `.env` file is included in `.gitignore` and will NOT be committed to GitHub. This is the professional way to handle secrets.
 
 3.  **Run the Script:**
     ```bash
     python bincom_test.py
     ```
+
+## Docker Support
+
+You can also run the application using Docker.
+
+1.  **Build the Image:**
+    ```bash
+    docker build -t bincom-test .
+    ```
+
+2.  **Run the Container:**
+    ```bash
+    docker run --env-file .env bincom-test
+    ```
+    *(Make sure you have your `.env` file configured locally first)*
 
 ## Database Setup
 
